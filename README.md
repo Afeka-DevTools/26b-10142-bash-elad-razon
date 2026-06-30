@@ -62,8 +62,8 @@ the most frequent to the least frequent.
 
 1. Clone the repository and enter its folder:
    ```bash
-   git clone <your repository address>
-   cd <repository folder>
+   git clone https://github.com/Afeka-DevTools/26b-10142-bash-elad-razon.git
+   cd 26b-10142-bash-elad-razon
    ```
 2. Give the scripts execute permission:
    ```bash
